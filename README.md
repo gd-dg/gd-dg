@@ -14,6 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=beta-tester)
+![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=beta-tester&mode=green)
+![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=beta-tester&mode=purple)
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=gpu)
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=gpu&mode=dark)
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=claude)
