@@ -21,6 +21,8 @@ Here are some ideas to get you started:
 
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=beta-tester&mode=purple)
 
+<a href="https://github.com/gd-dg"><img src="https://api.tokenphage.com/badge/gd-dg?theme=odometer-claude" alt="Tokenphage" align="absmiddle"/></a>
+
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=gpu)
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=gpu&mode=dark)
 ![Tokenphage](https://api.tokenphage.com/badge/gd-dg?theme=claude)
